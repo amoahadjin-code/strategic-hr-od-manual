@@ -1,0 +1,1739 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Strategic HR Organizational Development Manual Industry: Logistics and Supply Chain Operational Location: Lagos State Author: Amoah Ernest Registration Number: EDC/SDC/HRIA099 – EDC/SDC/HRIA103 Year: 2025 Document Status: Final Submission Reference: FINAL PROJECT</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --panel: rgba(255,255,255,0.06);
+      --panel2: rgba(255,255,255,0.08);
+      --border: rgba(255,255,255,0.10);
+      --text: rgba(255,255,255,0.90);
+      --muted: rgba(255,255,255,0.70);
+      --faint: rgba(255,255,255,0.55);
+      --accent: #67e8f9;
+      --accent2: #a78bfa;
+      --good: #34d399;
+      --warn: #fbbf24;
+      --danger: #fb7185;
+
+      --radius: 16px;
+      --radius2: 22px;
+      --shadow: 0 18px 60px rgba(0,0,0,0.40);
+      --shadow2: 0 12px 40px rgba(0,0,0,0.28);
+
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f8fb;
+        --panel: rgba(15, 23, 42, 0.05);
+        --panel2: rgba(15, 23, 42, 0.07);
+        --border: rgba(15, 23, 42, 0.10);
+        --text: rgba(15, 23, 42, 0.92);
+        --muted: rgba(15, 23, 42, 0.74);
+        --faint: rgba(15, 23, 42, 0.58);
+        --shadow: 0 18px 60px rgba(15, 23, 42, 0.12);
+        --shadow2: 0 12px 40px rgba(15, 23, 42, 0.10);
+      }
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b0f17;
+      --panel: rgba(255,255,255,0.06);
+      --panel2: rgba(255,255,255,0.08);
+      --border: rgba(255,255,255,0.10);
+      --text: rgba(255,255,255,0.90);
+      --muted: rgba(255,255,255,0.70);
+      --faint: rgba(255,255,255,0.55);
+      --shadow: 0 18px 60px rgba(0,0,0,0.40);
+      --shadow2: 0 12px 40px rgba(0,0,0,0.28);
+    }
+
+    [data-theme="light"] {
+      --bg: #f7f8fb;
+      --panel: rgba(15, 23, 42, 0.05);
+      --panel2: rgba(15, 23, 42, 0.07);
+      --border: rgba(15, 23, 42, 0.10);
+      --text: rgba(15, 23, 42, 0.92);
+      --muted: rgba(15, 23, 42, 0.74);
+      --faint: rgba(15, 23, 42, 0.58);
+      --shadow: 0 18px 60px rgba(15, 23, 42, 0.12);
+      --shadow2: 0 12px 40px rgba(15, 23, 42, 0.10);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--text);
+      background:
+        radial-gradient(1000px 520px at 20% 12%, rgba(103,232,249,0.18), transparent 60%),
+        radial-gradient(900px 520px at 80% 10%, rgba(167,139,250,0.18), transparent 60%),
+        radial-gradient(900px 620px at 50% 100%, rgba(52,211,153,0.10), transparent 60%),
+        var(--bg);
+      line-height: 1.55;
+    }
+
+    a { color: inherit; }
+    .app {
+      min-height: 100%;
+      padding: 22px;
+      display: grid;
+      grid-template-rows: auto 1fr;
+      gap: 16px;
+    }
+
+    .topbar {
+      background: linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.05));
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow2);
+      border-radius: var(--radius2);
+      padding: 18px 18px;
+      backdrop-filter: blur(10px);
+    }
+
+    .topbar .row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .titleblock h1 {
+      margin: 0 0 8px 0;
+      letter-spacing: -0.02em;
+      font-size: clamp(18px, 2.2vw, 26px);
+      font-weight: 720;
+    }
+
+    .meta {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.04);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .pill b { color: var(--text); font-weight: 640; }
+
+    .tools {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .search {
+      position: relative;
+      min-width: min(420px, 70vw);
+    }
+
+    .search input {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.04);
+      color: var(--text);
+      padding: 10px 12px 10px 38px;
+      outline: none;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.06);
+    }
+
+    .search input::placeholder { color: var(--faint); }
+
+    .search .icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      opacity: 0.75;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .btn {
+      border-radius: 12px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+    }
+
+    .btn:hover {
+      background: rgba(255,255,255,0.09);
+      transform: translateY(-1px);
+    }
+
+    .btn:active { transform: translateY(0px); }
+    .btn.primary {
+      background: linear-gradient(135deg, rgba(103,232,249,0.26), rgba(167,139,250,0.22));
+      border-color: rgba(103,232,249,0.22);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 16px;
+      align-items: stretch;
+      min-height: 0;
+    }
+
+    .sidebar {
+      border-radius: var(--radius2);
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.05);
+      box-shadow: var(--shadow2);
+      backdrop-filter: blur(10px);
+      padding: 12px;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar-head {
+      padding: 10px 10px 12px 10px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .sidebar-head .label {
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .tabs {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      overflow: auto;
+      padding-right: 4px;
+    }
+
+    .tab {
+      text-align: left;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.03);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 11px 12px;
+      transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
+      outline: none;
+    }
+
+    .tab:hover {
+      background: rgba(255,255,255,0.06);
+      transform: translateY(-1px);
+    }
+
+    .tab[aria-selected="true"] {
+      background: linear-gradient(135deg, rgba(103,232,249,0.22), rgba(167,139,250,0.20));
+      border-color: rgba(103,232,249,0.25);
+      box-shadow: 0 10px 26px rgba(103,232,249,0.06);
+    }
+
+    .tab-title {
+      display: block;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      font-size: 14px;
+      line-height: 1.25;
+    }
+
+    .content {
+      border-radius: var(--radius2);
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.05);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+      min-height: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .content-inner {
+      position: relative;
+      min-height: 0;
+      overflow: auto;
+    }
+
+    .tab-panel {
+      display: none;
+      padding: 18px 18px 22px 18px;
+      animation: fadeIn 220ms ease;
+    }
+
+    .tab-panel.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0px); }
+    }
+
+    .panel-inner { max-width: 980px; margin: 0 auto; }
+
+    .panel-title {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .panel-title h2 {
+      margin: 0;
+      font-size: clamp(18px, 2.1vw, 24px);
+      letter-spacing: -0.02em;
+    }
+
+    .panel-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .ghost {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 10px;
+      transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+    }
+    .ghost:hover {
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      transform: translateY(-1px);
+    }
+
+    .panel-content p { margin: 10px 0; color: var(--muted); }
+    .panel-content .lead { color: var(--text); font-weight: 640; margin-top: 14px; }
+    .panel-content h3 {
+      margin: 18px 0 8px 0;
+      font-size: 16px;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .panel-content h4 {
+      margin: 14px 0 6px 0;
+      font-size: 14px;
+      color: var(--text);
+      opacity: 0.95;
+      letter-spacing: -0.01em;
+    }
+    .secnum {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--faint);
+      margin-right: 8px;
+    }
+
+    .panel-content ul {
+      margin: 10px 0 12px 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+    .panel-content li { margin: 6px 0; }
+
+    .table-wrap { overflow-x: auto; margin: 14px 0; }
+    table.data {
+      width: 100%;
+      border-collapse: collapse;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    table.data th, table.data td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    table.data th {
+      text-align: left;
+      color: var(--text);
+      font-weight: 650;
+      background: rgba(255,255,255,0.06);
+      position: sticky;
+      top: 0;
+    }
+    table.data tr:last-child td { border-bottom: none; }
+
+    .toast {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 10;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.70);
+      color: rgba(255,255,255,0.92);
+      box-shadow: var(--shadow2);
+      backdrop-filter: blur(10px);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 200ms ease, transform 200ms ease;
+      max-width: min(420px, 86vw);
+      font-size: 13px;
+    }
+    .toast.show { opacity: 1; transform: translateY(0px); }
+
+    .kbd {
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 3px 6px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+    }
+
+    @media (max-width: 940px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { order: 2; }
+      .content { order: 1; }
+      .tabs {
+        flex-direction: row;
+        gap: 8px;
+        padding: 8px 2px;
+        overflow: auto;
+      }
+      .tab { min-width: 220px; }
+      .sidebar-head { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+      .search { min-width: min(520px, 92vw); }
+    }
+
+    @media print {
+      body { background: #ffffff; color: #111827; }
+      .topbar, .sidebar, .panel-actions, .toast { display: none !important; }
+      .content { border: none; box-shadow: none; }
+      .tab-panel { display: block !important; padding: 0; }
+      .panel-inner { max-width: none; }
+      .panel-content p, .panel-content li, .panel-content td { color: #111827; }
+      table.data { border: 1px solid #e5e7eb; }
+      table.data th { background: #f3f4f6; color: #111827; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar">
+      <div class="row">
+        <div class="titleblock">
+          <h1>Strategic HR Organizational Development Manual Industry: Logistics and Supply Chain Operational Location: Lagos State Author: Amoah Ernest Registration Number: EDC/SDC/HRIA099 – EDC/SDC/HRIA103 Year: 2025 Document Status: Final Submission Reference: FINAL PROJECT</h1>
+          <div class="meta">
+            <span class="pill"><b>Industry</b> Logistics and Supply Chain Operational Location: Lagos State Author: Amoah Ernest Registration Number: EDC/SDC/HRIA099 – EDC/SDC/HRIA103 Year: 2025 Document Status: Final Submission Reference: FINAL PROJECT</span>
+            <span class="pill"><b>Location</b> Lagos State Author: Amoah Ernest Registration Number: EDC/SDC/HRIA099 – EDC/SDC/HRIA103 Year: 2025 Document Status: Final Submission Reference: FINAL PROJECT</span>
+            <span class="pill"><b>Registration</b> EDC/SDC/HRIA099 – EDC/SDC/HRIA103 Year: 2025 Document Status: Final Submission Reference: FINAL PROJECT</span>
+            <span class="pill"><b>Status</b> Final Submission Reference: FINAL PROJECT</span>
+            <span class="pill"><b>Year</b> 2025 Document Status: Final Submission Reference: FINAL PROJECT</span>
+          </div>
+        </div>
+
+        <div class="tools">
+          <div class="search" title="Search within the active tab (Ctrl+K)">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor" stroke-width="2"/>
+              <path d="M16.4 16.4 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Search within this section" autocomplete="off" />
+          </div>
+          <button class="btn" type="button" id="toggleTheme" title="Toggle theme">
+            Theme
+          </button>
+          <button class="btn primary" type="button" id="printAll" title="Print the active section">
+            Print
+          </button>
+        </div>
+      </div>
+      <div class="meta" style="margin-top: 10px;">
+        <span class="pill"><b>Author</b> Amoah Ernest Registration Number: EDC/SDC/HRIA099 – EDC/SDC/HRIA103 Year: 2025 Document Status: Final Submission Reference: FINAL PROJECT</span>
+        <span class="pill">Tip: Switch tabs with <span class="kbd">Alt</span> + <span class="kbd">↑</span> / <span class="kbd">↓</span></span>
+      </div>
+    </header>
+
+    <main class="layout" aria-label="Manual content">
+      <aside class="sidebar" aria-label="Sections">
+        <div class="sidebar-head">
+          <div class="label">Sections</div>
+          <div class="label" style="opacity:0.8;">18 tabs</div>
+        </div>
+        <div class="tabs" role="tablist" aria-orientation="vertical" id="tablist">
+          <button class="tab" id="tab-cover" role="tab" aria-controls="cover" aria-selected="false" tabindex="-1" data-tab="cover">
+          <span class="tab-title">Cover</span>
+        </button>
+<button class="tab" id="tab-document-identification" role="tab" aria-controls="document-identification" aria-selected="false" tabindex="-1" data-tab="document-identification">
+          <span class="tab-title">Document Identification</span>
+        </button>
+<button class="tab" id="tab-authorization" role="tab" aria-controls="authorization" aria-selected="false" tabindex="-1" data-tab="authorization">
+          <span class="tab-title">Authorization</span>
+        </button>
+<button class="tab" id="tab-document-control" role="tab" aria-controls="document-control" aria-selected="false" tabindex="-1" data-tab="document-control">
+          <span class="tab-title">Document Control</span>
+        </button>
+<button class="tab" id="tab-executive-summary" role="tab" aria-controls="executive-summary" aria-selected="false" tabindex="-1" data-tab="executive-summary">
+          <span class="tab-title">Executive Summary</span>
+        </button>
+<button class="tab" id="tab-section-1-hr-governance-and-organizational-development-mandate" role="tab" aria-controls="section-1-hr-governance-and-organizational-development-mandate" aria-selected="false" tabindex="-1" data-tab="section-1-hr-governance-and-organizational-development-mandate">
+          <span class="tab-title">Section 1: Hr Governance And Organizational Development Mandate</span>
+        </button>
+<button class="tab" id="tab-section-2-organizational-structure-and-design-policy" role="tab" aria-controls="section-2-organizational-structure-and-design-policy" aria-selected="false" tabindex="-1" data-tab="section-2-organizational-structure-and-design-policy">
+          <span class="tab-title">Section 2: Organizational Structure And Design Policy</span>
+        </button>
+<button class="tab" id="tab-section-3-human-resource-planning-and-workforce-management-policy" role="tab" aria-controls="section-3-human-resource-planning-and-workforce-management-policy" aria-selected="false" tabindex="-1" data-tab="section-3-human-resource-planning-and-workforce-management-policy">
+          <span class="tab-title">Section 3: Human Resource Planning And Workforce Management Policy</span>
+        </button>
+<button class="tab" id="tab-section-4-recruitment-and-selection-policy" role="tab" aria-controls="section-4-recruitment-and-selection-policy" aria-selected="false" tabindex="-1" data-tab="section-4-recruitment-and-selection-policy">
+          <span class="tab-title">Section 4: Recruitment And Selection Policy</span>
+        </button>
+<button class="tab" id="tab-section-5-employee-onboarding-placement-and-deployment-policy" role="tab" aria-controls="section-5-employee-onboarding-placement-and-deployment-policy" aria-selected="false" tabindex="-1" data-tab="section-5-employee-onboarding-placement-and-deployment-policy">
+          <span class="tab-title">Section 5: Employee Onboarding, Placement, And Deployment Policy</span>
+        </button>
+<button class="tab" id="tab-section-6-performance-management-and-productivity-policy" role="tab" aria-controls="section-6-performance-management-and-productivity-policy" aria-selected="false" tabindex="-1" data-tab="section-6-performance-management-and-productivity-policy">
+          <span class="tab-title">Section 6: Performance Management And Productivity Policy</span>
+        </button>
+<button class="tab" id="tab-section-7-staffing-remuneration-and-welfare-management-policy" role="tab" aria-controls="section-7-staffing-remuneration-and-welfare-management-policy" aria-selected="false" tabindex="-1" data-tab="section-7-staffing-remuneration-and-welfare-management-policy">
+          <span class="tab-title">Section 7: Staffing, Remuneration, And Welfare Management Policy</span>
+        </button>
+<button class="tab" id="tab-section-8-learning-training-and-development-policy" role="tab" aria-controls="section-8-learning-training-and-development-policy" aria-selected="false" tabindex="-1" data-tab="section-8-learning-training-and-development-policy">
+          <span class="tab-title">Section 8: Learning, Training, And Development Policy</span>
+        </button>
+<button class="tab" id="tab-section-9-leadership-development-and-succession-planning-policy" role="tab" aria-controls="section-9-leadership-development-and-succession-planning-policy" aria-selected="false" tabindex="-1" data-tab="section-9-leadership-development-and-succession-planning-policy">
+          <span class="tab-title">Section 9: Leadership Development And Succession Planning Policy</span>
+        </button>
+<button class="tab" id="tab-section-10-employee-relations-and-disciplinary-management-policy" role="tab" aria-controls="section-10-employee-relations-and-disciplinary-management-policy" aria-selected="false" tabindex="-1" data-tab="section-10-employee-relations-and-disciplinary-management-policy">
+          <span class="tab-title">Section 10: Employee Relations And Disciplinary Management Policy</span>
+        </button>
+<button class="tab" id="tab-section-11-business-process-management-and-sop-governance-policy" role="tab" aria-controls="section-11-business-process-management-and-sop-governance-policy" aria-selected="false" tabindex="-1" data-tab="section-11-business-process-management-and-sop-governance-policy">
+          <span class="tab-title">Section 11: Business Process Management And Sop Governance Policy</span>
+        </button>
+<button class="tab" id="tab-section-12-change-management-and-organizational-culture-policy" role="tab" aria-controls="section-12-change-management-and-organizational-culture-policy" aria-selected="false" tabindex="-1" data-tab="section-12-change-management-and-organizational-culture-policy">
+          <span class="tab-title">Section 12: Change Management And Organizational Culture Policy</span>
+        </button>
+<button class="tab" id="tab-closure" role="tab" aria-controls="closure" aria-selected="false" tabindex="-1" data-tab="closure">
+          <span class="tab-title">Closure</span>
+        </button>
+        </div>
+      </aside>
+
+      <section class="content" aria-label="Reading panel">
+        <div class="content-inner" id="content">
+          <section class="tab-panel" id="cover" role="tabpanel" tabindex="0" aria-labelledby="tab-cover">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Cover</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>STRATEGIC HR ORGANIZATIONAL DEVELOPMENT MANUAL</p>
+<p>Logistics and Supply Chain Company Group A | Lagos State, Nigeria</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="document-identification" role="tabpanel" tabindex="0" aria-labelledby="tab-document-identification">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Document Identification</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>Document Title: Strategic HR Organizational Development Manual Industry: Logistics and Supply Chain Operational Location: Lagos State Author: Amoah Ernest Registration Number: EDC/SDC/HRIA099 – EDC/SDC/HRIA103 Year: 2025 Document Status: Final Submission Reference: FINAL PROJECT</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="authorization" role="tabpanel" tabindex="0" aria-labelledby="tab-authorization">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Authorization</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>This Strategic HR Organizational Development Manual is issued under the authority of Executive Management. The provisions of this manual are mandatory and apply to all employees, departments, and operational units of the organization.</p>
+<p>No deviation from the standards, policies, or procedures contained herein is permitted without written authorization from Executive Management.</p>
+<p>Approved by: Managing Director Logistics and Supply Chain Company Lagos State</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="document-control" role="tabpanel" tabindex="0" aria-labelledby="tab-document-control">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Document Control</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Item</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td>Document Version</td><td>1.0</td></tr><tr><td>Effective Date</td><td>2025</td></tr><tr><td>Review Cycle</td><td>Annual</td></tr><tr><td>Document Owner</td><td>Human Resources Department</td></tr><tr><td>Custodian</td><td>HR Generalist</td></tr><tr><td>Distribution</td><td>Executive Management, HR, Operations</td></tr>
+        </tbody>
+      </table>
+    </div>
+<p>Unauthorized reproduction or modification of this document is prohibited.</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="executive-summary" role="tabpanel" tabindex="0" aria-labelledby="tab-executive-summary">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Executive Summary</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>This Strategic HR Organizational Development Manual establishes the official framework for managing organizational structure, workforce capability, and process discipline within a Logistics and Supply Chain company operating in Lagos State.</p>
+<p>The manual converts HR and Organizational Development principles into enforceable corporate standards that support operational efficiency, service reliability, workforce accountability, and regulatory compliance.</p>
+<p class='lead'>The document serves as:</p>
+<ul><li>A governance reference for Executive Management</li><li>An operational guide for HR and line managers</li><li>A control instrument for workforce related risk</li></ul>
+<p>All HR and people management decisions shall be guided by this manual.</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-1-hr-governance-and-organizational-development-mandate" role="tabpanel" tabindex="0" aria-labelledby="tab-section-1-hr-governance-and-organizational-development-mandate">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 1: Hr Governance And Organizational Development Mandate</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>HR GOVERNANCE AND ORGANIZATIONAL DEVELOPMENT MANDATE</p>
+<h3 id='1.1'><span class='secnum'>1.1</span> Policy Statement</h3>
+<p>The organization adopts Human Resources and Organizational Development as a governance function responsible for ensuring structural clarity, workforce effectiveness, and process discipline across all operations.</p>
+<p>HR is mandated to operate as a business control unit, not an administrative support function.</p>
+<h3 id='1.2'><span class='secnum'>1.2</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>All permanent, contract, and temporary employees</li><li>All departments including operations, fleet, warehousing, customer service, and administration</li><li>All company locations within Lagos State</li></ul>
+<h3 id='1.3'><span class='secnum'>1.3</span> HR Organizational Development Mandate</h3>
+<p class='lead'>The HR function is responsible for:</p>
+<ul><li>Designing and maintaining the organizational structure</li><li>Ensuring role clarity and accountability</li><li>Establishing workforce planning and staffing controls</li><li>Enforcing performance management systems</li><li>Governing people related processes and policies</li><li>Managing organizational change and capability development</li></ul>
+<h3 id='1.4'><span class='secnum'>1.4</span> HR Governance Authority</h3>
+<p class='lead'>The HR Department has authority to:</p>
+<ul><li>Enforce HR policies and procedures</li><li>Validate recruitment and deployment decisions</li><li>Audit workforce practices</li><li>Escalate noncompliance to Executive Management</li></ul>
+<p>No operational unit may override HR governance without executive approval.</p>
+<h3 id='1.5'><span class='secnum'>1.5</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Approves HR and OD policies</p>
+<p>Endorses organizational structures</p>
+<p>Sanctions workforce plans and budgets</p>
+<p>HR Generalist</p>
+<p>Custodian of this manual</p>
+<p>Implements HR governance frameworks</p>
+<p>Monitors compliance and effectiveness</p>
+<h4>Line Managers</h4>
+<p>Apply HR policies within their units</p>
+<p>Ensure role clarity and performance discipline</p>
+<h3 id='1.6'><span class='secnum'>1.6</span> Quality Assurance and Control</h3>
+<p class='lead'>HR governance effectiveness shall be ensured through:</p>
+<ul><li>Periodic compliance audits</li><li>Workforce data validation</li><li>Policy enforcement reviews</li><li>Executive reporting</li></ul>
+<p>Non compliance shall attract corrective and disciplinary measures.</p>
+<h3 id='1.7'><span class='secnum'>1.7</span> Chapter Deliverables</h3>
+<p>HR governance framework</p>
+<p>Authority and escalation matrix</p>
+<p>Compliance monitoring checklist</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-2-organizational-structure-and-design-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-2-organizational-structure-and-design-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 2: Organizational Structure And Design Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>ORGANIZATIONAL STRUCTURE AND DESIGN POLICY</p>
+<h3 id='2.1'><span class='secnum'>2.1</span> Policy Statement</h3>
+<p>The organization shall maintain a formal, documented, and approved organizational structure that supports operational efficiency, accountability, service delivery, and regulatory compliance.</p>
+<p>All reporting lines, role relationships, and authority levels must be clearly defined, approved, and communicated. Informal or undocumented reporting arrangements are prohibited.</p>
+<h3 id='2.2'><span class='secnum'>2.2</span> Purpose of Organizational Structure</h3>
+<p class='lead'>The organizational structure exists to:</p>
+<ul><li>Enable clear decision making</li><li>Define accountability for operational outcomes</li><li>Support efficient workflow across logistics operations</li><li>Control span of authority and responsibility</li><li>Reduce role overlap and operational conflict</li></ul>
+<p>The structure shall directly reflect the operational requirements of a logistics and supply chain business operating in Lagos State.</p>
+<h3 id='2.3'><span class='secnum'>2.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>All departments and units</li><li>All management, supervisory, and operational roles</li><li>All permanent and contract positions</li></ul>
+<p>No role may be created, modified, or abolished outside this policy framework.</p>
+<h3 id='2.4'><span class='secnum'>2.4</span> Organizational Design Principles</h3>
+<p>Clarity of Authority Every role shall have one direct reporting line.</p>
+<p>Defined Span of Control Supervisory roles shall manage a reasonable number of direct reports to ensure effective oversight.</p>
+<p>Functional Alignment Roles shall be grouped by function to support operational efficiency.</p>
+<p>Operational Control Structures shall support shift based operations, fleet management, and service coordination.</p>
+<p>Scalability The structure shall allow for expansion without disruption.</p>
+<h3 id='2.5'><span class='secnum'>2.5</span> Approved Organizational Structure Framework</h3>
+<h4>Executive Management</h4>
+<h4>Operations</h4>
+<p>Fleet and Dispatch</p>
+<p>Warehousing and Inventory</p>
+<h4>Customer Service</h4>
+<p>Finance and Administration</p>
+<h4>Human Resources</h4>
+<p>Each function shall operate within approved authority and accountability boundaries.</p>
+<h3 id='2.6'><span class='secnum'>2.6</span> Organizational Chart Governance</h3>
+<p>The official organizational chart shall be maintained by HR</p>
+<p>All changes require Managing Director approval</p>
+<p>Updated charts shall be communicated to all staff</p>
+<p>Obsolete charts shall be withdrawn immediately</p>
+<p>Operating without a valid organizational chart is prohibited.</p>
+<h3 id='2.7'><span class='secnum'>2.7</span> Job Analysis and Role Definition Standards</h3>
+<p class='lead'>Every position within the organization shall have an approved job description containing:</p>
+<ul><li>Job title</li></ul>
+<h4>Department</h4>
+<p>Reporting line</p>
+<p>Purpose of role</p>
+<p>Key responsibilities</p>
+<p>Authority limits</p>
+<p>Required competencies</p>
+<p>HR is responsible for job analysis and validation.</p>
+<h3 id='2.8'><span class='secnum'>2.8</span> Role Classification and Job Families</h3>
+<h4>Executive Management</h4>
+<h4>Management</h4>
+<h4>Supervisory</h4>
+<h4>Officer</h4>
+<h4>Operational Support</h4>
+<p>Job family classification guides recruitment, performance management, and remuneration.</p>
+<h3 id='2.9'><span class='secnum'>2.9</span> Authority, Accountability, and Reporting Lines</h3>
+<p>Authority shall align with role responsibility</p>
+<p>Accountability shall be measurable</p>
+<p>Reporting lines shall be documented and enforced</p>
+<p>Dual reporting relationships are not permitted unless formally approved.</p>
+<h3 id='2.10'><span class='secnum'>2.10</span> Structure Review and Change Control</h3>
+<h4>Annually</h4>
+<p>During major operational changes</p>
+<p>When introducing new services or locations</p>
+<p>All structural changes must follow a formal change control process.</p>
+<h3 id='2.11'><span class='secnum'>2.11</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Approves organizational structure</p>
+<p>Sanctions structural changes</p>
+<p>HR Generalist</p>
+<p>Designs and maintains organizational structure</p>
+<p>Conducts job analysis and validation</p>
+<h4>Line Managers</h4>
+<p>Operate within approved structures</p>
+<p>Escalate structural issues through HR</p>
+<h3 id='2.12'><span class='secnum'>2.12</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Compliance is ensured through:</p>
+<ul><li>Structure audits</li><li>Role clarity assessments</li><li>Authority matrix reviews</li></ul>
+<p>Non compliance shall result in corrective action.</p>
+<h3 id='2.13'><span class='secnum'>2.13</span> Section Deliverables</h3>
+<p>Approved organizational chart</p>
+<p>Job description templates</p>
+<p>Role classification framework</p>
+<p>Authority and reporting matrix</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-3-human-resource-planning-and-workforce-management-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-3-human-resource-planning-and-workforce-management-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 3: Human Resource Planning And Workforce Management Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>HUMAN RESOURCE PLANNING AND WORKFORCE MANAGEMENT POLICY</p>
+<h3 id='3.1'><span class='secnum'>3.1</span> Policy Statement</h3>
+<p>The organization shall maintain a formal Human Resource Planning and Workforce Management system to ensure optimal workforce capacity, cost control, operational continuity, and regulatory compliance.</p>
+<p>All workforce decisions shall be based on approved workforce plans. Unauthorized hiring, deployment, or headcount changes are prohibited.</p>
+<h3 id='3.2'><span class='secnum'>3.2</span> Purpose of Workforce Planning</h3>
+<p class='lead'>The purpose of workforce planning is to:</p>
+<ul><li>Align workforce size with operational demand</li><li>Ensure availability of required skills and competencies</li><li>Control labor cost relative to revenue and service contracts</li><li>Anticipate workforce risks and succession gaps</li><li>Support sustainable business growth</li></ul>
+<h3 id='3.3'><span class='secnum'>3.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>All permanent, contract, and temporary employees</li><li>All departments and operational units</li><li>All hiring, deployment, and redeployment decisions</li></ul>
+<h3 id='3.4'><span class='secnum'>3.4</span> Workforce Planning Governance Structure</h3>
+<h4>Governance Roles</h4>
+<div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Role</th><th>Responsibility</th></tr></thead>
+        <tbody>
+          <tr><td>Managing Director</td><td>Approves workforce plans and budgets</td></tr><tr><td>Operations Manager</td><td>Provides operational demand forecasts</td></tr><tr><td>HR Generalist</td><td>Develops and maintains workforce plans</td></tr><tr><td>Finance</td><td>Validates workforce cost implications</td></tr><tr><td>Line Managers</td><td>Confirm utilization and productivity</td></tr>
+        </tbody>
+      </table>
+    </div>
+<p>No workforce plan is valid without Executive approval.</p>
+<h3 id='3.5'><span class='secnum'>3.5</span> Workforce Planning Process</h3>
+<p class='lead'>The workforce planning process shall include:</p>
+<ul><li>Business demand analysis</li><li>Workforce demand forecasting</li><li>Workforce supply assessment</li><li>Gap analysis</li><li>Workforce action planning</li><li>Executive approval</li></ul>
+<p>Each step must be documented and retained by HR.</p>
+<h3 id='3.6'><span class='secnum'>3.6</span> Workforce Demand Forecasting</h3>
+<p class='lead'>Workforce demand shall be determined based on:</p>
+<ul><li>Delivery volumes and route coverage</li><li>Fleet size and shift operations</li><li>Warehouse throughput levels</li><li>Client service requirements</li><li>Seasonal and contract driven fluctuations</li></ul>
+<p>Demand forecasts must be reviewed quarterly.</p>
+<h3 id='3.7'><span class='secnum'>3.7</span> Workforce Supply Analysis</h3>
+<p class='lead'>Workforce supply analysis shall consider:</p>
+<ul><li>Current headcount by role and department</li><li>Skill availability and competence levels</li><li>Absenteeism and turnover trends</li><li>Contract expiration and attrition risks</li></ul>
+<p>HR shall maintain an updated Workforce Inventory Register.</p>
+<h3 id='3.8'><span class='secnum'>3.8</span> Workforce Gap Analysis</h3>
+<p class='lead'>HR shall conduct gap analysis to identify:</p>
+<ul><li>Headcount shortages</li><li>Skill deficits</li><li>Overstaffing risks</li><li>Critical role dependencies</li></ul>
+<p>Identified gaps must be addressed through recruitment, training, redeployment, or process improvement.</p>
+<h3 id='3.9'><span class='secnum'>3.9</span> Workforce Risk Management</h3>
+<p class='lead'>Critical workforce risks include:</p>
+<ul><li>Dependence on single role holders</li><li>High turnover in operational roles</li><li>Skill scarcity in supervisory roles</li><li>Overtime dependency</li></ul>
+<p>HR shall classify roles by risk level and implement mitigation plans.</p>
+<h3 id='3.10'><span class='secnum'>3.10</span> Workforce Cost Management</h3>
+<p class='lead'>Workforce planning shall integrate:</p>
+<ul><li>Salary and wage costs</li><li>Overtime expenses</li><li>Statutory contributions</li><li>Training and development costs</li></ul>
+<p>Labor cost must remain within approved budget thresholds.</p>
+<h3 id='3.11'><span class='secnum'>3.11</span> Integration with HR Systems</h3>
+<p class='lead'>Workforce planning informs:</p>
+<ul><li>Recruitment and selection</li><li>Learning and development</li><li>Performance management</li><li>Succession planning</li></ul>
+<p>No HR intervention shall be executed in isolation from the workforce plan.</p>
+<h3 id='3.12'><span class='secnum'>3.12</span> Monitoring and Review</h3>
+<p>Workforce plans shall be reviewed quarterly</p>
+<p>Variances require justification and approval</p>
+<p>Annual workforce planning audits shall be conducted</p>
+<h3 id='3.13'><span class='secnum'>3.13</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Approves workforce plans</p>
+<p>HR Generalist</p>
+<p>Develops and controls workforce planning process</p>
+<h4>Line Managers</h4>
+<p>Implement approved workforce plans</p>
+<h3 id='3.14'><span class='secnum'>3.14</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Compliance is enforced through:</p>
+<ul><li>Headcount audits</li><li>Cost variance analysis</li><li>Executive workforce reporting</li></ul>
+<p>Non compliance shall attract corrective measures.</p>
+<h3 id='3.15'><span class='secnum'>3.15</span> Section Deliverables</h3>
+<p>Approved workforce plan</p>
+<p>Workforce inventory register</p>
+<p>Workforce risk matrix</p>
+<p>Workforce cost projection</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-4-recruitment-and-selection-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-4-recruitment-and-selection-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 4: Recruitment And Selection Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>RECRUITMENT AND SELECTION POLICY</p>
+<h3 id='4.1'><span class='secnum'>4.1</span> Policy Statement</h3>
+<p>The organization shall operate a structured, transparent, and merit based recruitment and selection system to attract, assess, and appoint competent personnel required to support operational and strategic objectives.</p>
+<p>All recruitment activities must comply with approved workforce plans, internal governance standards, and applicable labor regulations.</p>
+<p>Unauthorized recruitment is prohibited.</p>
+<h3 id='4.2'><span class='secnum'>4.2</span> Purpose of Recruitment and Selection</h3>
+<p class='lead'>The recruitment and selection system exists to:</p>
+<ul><li>Ensure timely availability of competent personnel</li><li>Support operational continuity and service quality</li><li>Promote fairness and equal opportunity</li><li>Reduce hiring risk and turnover</li><li>Maintain workforce quality and discipline</li></ul>
+<h3 id='4.3'><span class='secnum'>4.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>All permanent, contract, and temporary roles</li><li>Internal and external recruitment</li><li>All departments and locations</li></ul>
+<h3 id='4.4'><span class='secnum'>4.4</span> Recruitment Authorization and Control</h3>
+<p class='lead'>Recruitment may only commence when:</p>
+<ul><li>The role exists within the approved organizational structure</li><li>The role is included in the approved workforce plan</li><li>Budget approval has been confirmed</li><li>Recruitment authorization is issued by HR</li></ul>
+<p>No department may recruit independently.</p>
+<h3 id='4.5'><span class='secnum'>4.5</span> Recruitment Methods</h3>
+<p class='lead'>Approved recruitment methods include:</p>
+<ul><li>Internal vacancy announcements</li><li>External job advertisements</li><li>Recruitment agencies</li><li>Employee referrals</li></ul>
+<p>All recruitment channels must be approved by HR.</p>
+<h3 id='4.6'><span class='secnum'>4.6</span> Selection Standards</h3>
+<p class='lead'>Selection decisions shall be based on:</p>
+<ul><li>Job related competencies</li><li>Required qualifications and experience</li><li>Behavioral and technical assessment results</li><li>Interview outcomes</li></ul>
+<p>Non job related criteria are prohibited.</p>
+<h3 id='4.7'><span class='secnum'>4.7</span> Interview and Assessment Process</h3>
+<p class='lead'>The standard selection process includes:</p>
+<ul><li>Application screening</li></ul>
+<h4>Shortlisting</h4>
+<p>Structured interviews</p>
+<p>Competency assessment</p>
+<p>Reference checks</p>
+<p>Final approval</p>
+<p>All interviews shall follow approved interview guides.</p>
+<h3 id='4.8'><span class='secnum'>4.8</span> Interview Governance</h3>
+<p>Interview panels shall include HR representation</p>
+<p>Interview outcomes shall be documented</p>
+<p>Selection decisions require HR validation</p>
+<p>Interview records must be retained.</p>
+<h3 id='4.9'><span class='secnum'>4.9</span> Appointment and Offer Management</h3>
+<p>Appointment letters shall be issued by HR</p>
+<p>Terms and conditions must comply with labor law</p>
+<p>No verbal employment commitments are permitted</p>
+<p>Offers become valid only upon written acceptance.</p>
+<h3 id='4.10'><span class='secnum'>4.10</span> Recruitment Records Management</h3>
+<h4>Applications</h4>
+<p>Interview evaluations</p>
+<p>Selection justifications</p>
+<p>Offer letters</p>
+<p>Records shall be retained in accordance with data protection requirements.</p>
+<h3 id='4.11'><span class='secnum'>4.11</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Approves critical hires</p>
+<p>HR Generalist</p>
+<p>Manages recruitment process</p>
+<p>Ensures compliance and documentation</p>
+<h4>Line Managers</h4>
+<p>Participate in interviews</p>
+<p>Validate role requirements</p>
+<h3 id='4.12'><span class='secnum'>4.12</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Recruitment quality is ensured through:</p>
+<ul><li>Process audits</li><li>Turnover analysis</li><li>Hiring effectiveness reviews</li></ul>
+<p>Non compliance shall attract corrective action.</p>
+<h3 id='4.13'><span class='secnum'>4.13</span> Section Deliverables</h3>
+<p>Recruitment authorization form</p>
+<p>Interview guides and scorecards</p>
+<p>Selection justification template</p>
+<p>Offer letter templates</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-5-employee-onboarding-placement-and-deployment-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-5-employee-onboarding-placement-and-deployment-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 5: Employee Onboarding, Placement, And Deployment Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>EMPLOYEE ONBOARDING, PLACEMENT, AND DEPLOYMENT POLICY</p>
+<h3 id='5.1'><span class='secnum'>5.1</span> Policy Statement</h3>
+<p>The organization shall operate a formal onboarding, placement, and deployment system to ensure that newly engaged employees are effectively integrated, correctly positioned, and productively deployed in line with operational requirements.</p>
+<p>No employee shall commence duties without completing the approved onboarding process.</p>
+<h3 id='5.2'><span class='secnum'>5.2</span> Purpose of Onboarding and Deployment</h3>
+<p class='lead'>This policy exists to:</p>
+<ul><li>Ensure rapid employee integration and productivity</li><li>Communicate organizational standards and expectations</li><li>Reduce early stage turnover and operational errors</li><li>Support safety, compliance, and service quality</li><li>Align employee placement with skills and operational needs</li></ul>
+<h3 id='5.3'><span class='secnum'>5.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>All newly recruited employees</li><li>Transferred and redeployed employees</li><li>Permanent, contract, and temporary staff</li></ul>
+<h3 id='5.4'><span class='secnum'>5.4</span> Onboarding Governance and Control</h3>
+<p>HR shall coordinate the onboarding process in collaboration with line management.</p>
+<p class='lead'>Onboarding is mandatory and includes:</p>
+<ul><li>Documentation and compliance verification</li><li>Organizational orientation</li><li>Role specific induction</li><li>Safety and operational briefings</li></ul>
+<p>Incomplete onboarding invalidates deployment.</p>
+<h3 id='5.5'><span class='secnum'>5.5</span> Pre Employment Documentation Requirements</h3>
+<p class='lead'>Before deployment, employees must submit:</p>
+<ul><li>Signed employment contract</li><li>Valid identification documents</li><li>Educational and professional certificates</li><li>Medical fitness confirmation where applicable</li></ul>
+<p>HR shall validate and retain all records.</p>
+<h3 id='5.6'><span class='secnum'>5.6</span> Organizational Orientation Standards</h3>
+<p class='lead'>Organizational orientation shall cover:</p>
+<ul><li>Company mission and values</li><li>Organizational structure</li><li>Code of conduct</li><li>HR policies and procedures</li><li>Safety and security standards</li></ul>
+<p>Orientation attendance is compulsory.</p>
+<h3 id='5.7'><span class='secnum'>5.7</span> Role Placement and Deployment Rules</h3>
+<p class='lead'>Employee placement shall be based on:</p>
+<ul><li>Approved job descriptions</li><li>Competency and skill assessment</li><li>Operational requirements</li></ul>
+<p>Deployment outside approved roles is prohibited.</p>
+<h3 id='5.8'><span class='secnum'>5.8</span> Deployment Authorization</h3>
+<p class='lead'>Deployment requires:</p>
+<ul><li>HR confirmation of onboarding completion</li><li>Line manager acceptance</li><li>Issuance of deployment confirmation</li></ul>
+<p>Employees may not self deploy.</p>
+<h3 id='5.9'><span class='secnum'>5.9</span> Probation and Initial Performance Monitoring</h3>
+<p>All newly appointed employees shall undergo a probation period as specified in their contract.</p>
+<p class='lead'>During probation:</p>
+<ul><li>Performance shall be monitored</li><li>Conduct and attendance shall be assessed</li><li>Suitability for confirmation shall be evaluated</li></ul>
+<p>Confirmation decisions shall be documented.</p>
+<h3 id='5.10'><span class='secnum'>5.10</span> Redeployment and Transfers</h3>
+<p class='lead'>Employee redeployment may occur due to:</p>
+<ul><li>Operational needs</li><li>Skill realignment</li><li>Performance management actions</li></ul>
+<p>All redeployments require HR approval and documentation.</p>
+<h3 id='5.11'><span class='secnum'>5.11</span> Roles and Responsibilities</h3>
+<p>HR Generalist</p>
+<p>Coordinates onboarding and deployment</p>
+<p>Ensures compliance and documentation</p>
+<h4>Line Managers</h4>
+<p>Conduct role induction</p>
+<p>Monitor initial performance</p>
+<h4>Employees</h4>
+<p>Comply with onboarding requirements</p>
+<h3 id='5.12'><span class='secnum'>5.12</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Compliance shall be ensured through:</p>
+<ul><li>Onboarding completion audits</li><li>Deployment authorization reviews</li><li>Probation outcome analysis</li></ul>
+<p>Non compliance attracts corrective action.</p>
+<h3 id='5.13'><span class='secnum'>5.13</span> Section Deliverables</h3>
+<p>Onboarding checklist</p>
+<p>Orientation program outline</p>
+<p>Deployment confirmation template</p>
+<p>Probation assessment form</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-6-performance-management-and-productivity-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-6-performance-management-and-productivity-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 6: Performance Management And Productivity Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>PERFORMANCE MANAGEMENT AND PRODUCTIVITY POLICY</p>
+<h3 id='6.1'><span class='secnum'>6.1</span> Policy Statement</h3>
+<p>The organization shall operate a formal performance management system to ensure employee accountability, productivity, service quality, and alignment with organizational objectives.</p>
+<p>Performance management is mandatory for all employees. Performance outcomes shall directly inform rewards, development, deployment, and disciplinary actions.</p>
+<h3 id='6.2'><span class='secnum'>6.2</span> Purpose of Performance Management</h3>
+<p class='lead'>The performance management system exists to:</p>
+<ul><li>Translate organizational goals into individual accountability</li><li>Drive productivity and service reliability</li><li>Monitor employee contribution and conduct</li><li>Identify performance gaps and development needs</li><li>Support fair and objective decision making</li></ul>
+<h3 id='6.3'><span class='secnum'>6.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>All permanent, contract, and temporary employees</li><li>All departments and operational units</li><li>All levels of staff, including management</li></ul>
+<h3 id='6.4'><span class='secnum'>6.4</span> Performance Management Framework</h3>
+<p class='lead'>The organization adopts a goal and KPI based performance management framework comprising:</p>
+<ul><li>Performance planning</li><li>Performance monitoring</li><li>Performance review</li><li>Performance improvement</li></ul>
+<p>Performance shall be measured against clearly defined and approved indicators.</p>
+<h3 id='6.5'><span class='secnum'>6.5</span> Performance Planning</h3>
+<p class='lead'>At the beginning of each performance cycle:</p>
+<ul><li>Organizational objectives shall be cascaded to departments</li><li>Departmental objectives shall be translated into individual KPIs</li><li>Performance expectations shall be documented</li></ul>
+<p>All employees must have documented performance targets.</p>
+<h3 id='6.6'><span class='secnum'>6.6</span> Key Performance Indicators</h3>
+<p class='lead'>KPIs shall be:</p>
+<ul><li>Role specific</li><li>Measurable and achievable</li><li>Aligned with operational outputs</li></ul>
+<p class='lead'>Examples include:</p>
+<ul><li>Delivery timeliness</li><li>Route efficiency</li><li>Inventory accuracy</li><li>Customer complaint resolution</li><li>Attendance and safety compliance</li></ul>
+<h3 id='6.7'><span class='secnum'>6.7</span> Performance Monitoring</h3>
+<p class='lead'>Line managers shall:</p>
+<ul><li>Monitor performance continuously</li><li>Provide feedback and guidance</li><li>Document performance observations</li></ul>
+<p>Performance issues shall be addressed promptly.</p>
+<h3 id='6.8'><span class='secnum'>6.8</span> Performance Review Process</h3>
+<p class='lead'>Formal performance reviews shall be conducted:</p>
+<ul><li>Quarterly for operational roles</li><li>Bi annually for supervisory and management roles</li></ul>
+<p class='lead'>Reviews shall assess:</p>
+<ul><li>Achievement of KPIs</li><li>Behavioral conduct</li><li>Compliance with organizational standards</li></ul>
+<p>All reviews must be documented.</p>
+<h3 id='6.9'><span class='secnum'>6.9</span> Performance Rating and Outcomes</h3>
+<p class='lead'>Performance ratings shall inform:</p>
+<ul><li>Confirmation and promotion decisions</li><li>Training and development needs</li><li>Rewards and incentives</li><li>Performance improvement plans</li></ul>
+<p>Unacceptable performance shall trigger corrective action.</p>
+<h3 id='6.10'><span class='secnum'>6.10</span> Performance Improvement Management</h3>
+<p>Employees with performance gaps shall be placed on a Performance Improvement Plan.</p>
+<p class='lead'>Performance Improvement Plans shall:</p>
+<ul><li>Specify performance gaps</li><li>Define corrective actions</li><li>Set timelines for improvement</li><li>Be monitored and reviewed</li></ul>
+<p>Failure to improve may result in disciplinary action.</p>
+<h3 id='6.11'><span class='secnum'>6.11</span> Linkage to Reward and Discipline</h3>
+<p class='lead'>Performance outcomes shall be directly linked to:</p>
+<ul><li>Salary adjustments</li><li>Incentives and bonuses</li><li>Career progression</li><li>Disciplinary processes</li></ul>
+<p>Performance management is a control mechanism.</p>
+<h3 id='6.12'><span class='secnum'>6.12</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Endorses performance management framework</p>
+<p>HR Generalist</p>
+<p>Administers performance system</p>
+<p>Ensures consistency and compliance</p>
+<h4>Line Managers</h4>
+<p>Set targets</p>
+<p>Monitor and review performance</p>
+<h4>Employees</h4>
+<p>Deliver assigned performance targets</p>
+<h3 id='6.13'><span class='secnum'>6.13</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Compliance shall be ensured through:</p>
+<ul><li>Review completion audits</li><li>KPI alignment checks</li><li>Performance data validation</li></ul>
+<p>Non compliance attracts corrective measures.</p>
+<h3 id='6.14'><span class='secnum'>6.14</span> Section Deliverables</h3>
+<p>Performance planning template</p>
+<p>KPI library for logistics roles</p>
+<p>Performance review forms</p>
+<p>Performance Improvement Plan template</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-7-staffing-remuneration-and-welfare-management-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-7-staffing-remuneration-and-welfare-management-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 7: Staffing, Remuneration, And Welfare Management Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>STAFFING, REMUNERATION, AND WELFARE MANAGEMENT POLICY</p>
+<h3 id='7.1'><span class='secnum'>7.1</span> Policy Statement</h3>
+<p>The organization shall operate a structured staffing, remuneration, and welfare management system to ensure internal equity, cost control, employee motivation, and compliance with applicable labor regulations.</p>
+<p>All remuneration and welfare decisions shall be governed by approved policies and budgetary controls. Unauthorized payments or benefits are prohibited.</p>
+<h3 id='7.2'><span class='secnum'>7.2</span> Purpose of Staffing, Remuneration, and Welfare Management</h3>
+<p class='lead'>This policy exists to:</p>
+<ul><li>Attract and retain competent personnel</li><li>Ensure fair and equitable compensation</li><li>Control labor costs</li><li>Support employee well being and productivity</li><li>Maintain compliance with statutory obligations</li></ul>
+<h3 id='7.3'><span class='secnum'>7.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>All permanent, contract, and temporary employees</li><li>All salary, allowance, and benefit decisions</li><li>All departments and operational units</li></ul>
+<h3 id='7.4'><span class='secnum'>7.4</span> Staffing Standards</h3>
+<p class='lead'>Staffing decisions shall be guided by:</p>
+<ul><li>Approved organizational structure</li><li>Valid workforce plan</li><li>Role requirements and competency standards</li></ul>
+<p>Staffing outside approved plans is prohibited.</p>
+<h3 id='7.5'><span class='secnum'>7.5</span> Remuneration Framework</h3>
+<p class='lead'>The organization adopts a structured remuneration framework comprising:</p>
+<ul><li>Basic salary</li><li>Approved allowances</li><li>Statutory contributions</li><li>Performance related incentives where applicable</li></ul>
+<p>All salary structures shall be documented and approved by Executive Management.</p>
+<h3 id='7.6'><span class='secnum'>7.6</span> Salary Administration</h3>
+<p class='lead'>Salary administration shall ensure:</p>
+<ul><li>Consistency across similar roles</li><li>Alignment with job family classifications</li><li>Compliance with minimum wage and labor regulations</li></ul>
+<p>Salary adjustments require formal approval and documentation.</p>
+<h3 id='7.7'><span class='secnum'>7.7</span> Payroll Management and Controls</h3>
+<p class='lead'>Payroll processing shall:</p>
+<ul><li>Be managed by HR in collaboration with Finance</li><li>Be supported by verified attendance and performance data</li><li>Undergo pre payment validation and approval</li></ul>
+<p>Payroll errors shall be investigated and corrected promptly.</p>
+<h3 id='7.8'><span class='secnum'>7.8</span> Statutory and Regulatory Compliance</h3>
+<p class='lead'>The organization shall comply with all statutory requirements including:</p>
+<ul><li>Pension contributions</li><li>Tax deductions</li><li>Social security obligations</li></ul>
+<p>Non compliance exposes the organization to legal and financial risk.</p>
+<h3 id='7.9'><span class='secnum'>7.9</span> Employee Welfare Programs</h3>
+<p class='lead'>Approved welfare provisions may include:</p>
+<ul><li>Medical support arrangements</li><li>Leave entitlements</li><li>Safety and health provisions</li><li>Employee support initiatives</li></ul>
+<p>Welfare programs shall be administered consistently.</p>
+<h3 id='7.10'><span class='secnum'>7.10</span> Overtime and Allowance Management</h3>
+<p class='lead'>Overtime and allowances shall:</p>
+<ul><li>Be approved in advance</li><li>Be supported by operational justification</li><li>Be monitored to prevent abuse</li></ul>
+<p>Unauthorized overtime payments are prohibited.</p>
+<h3 id='7.11'><span class='secnum'>7.11</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Approves remuneration framework</p>
+<p>HR Generalist</p>
+<p>Administers staffing and remuneration systems</p>
+<p>Ensures compliance</p>
+<h4>Finance</h4>
+<p>Validates payroll and statutory payments</p>
+<h4>Line Managers</h4>
+<p>Authorize attendance and overtime</p>
+<h3 id='7.12'><span class='secnum'>7.12</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Compliance shall be ensured through:</p>
+<ul><li>Payroll audits</li><li>Cost variance analysis</li><li>Statutory compliance reviews</li></ul>
+<p>Breaches shall attract corrective action.</p>
+<h3 id='7.13'><span class='secnum'>7.13</span> Section Deliverables</h3>
+<p>Salary structure framework</p>
+<p>Payroll control checklist</p>
+<p>Welfare policy outline</p>
+<p>Overtime approval template</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-8-learning-training-and-development-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-8-learning-training-and-development-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 8: Learning, Training, And Development Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>LEARNING, TRAINING, AND DEVELOPMENT POLICY</p>
+<h3 id='8.1'><span class='secnum'>8.1</span> Policy Statement</h3>
+<p>The organization shall operate a structured learning, training, and development system to build workforce capability, sustain operational performance, and support leadership continuity.</p>
+<p>Training and development activities shall be aligned with business needs, performance gaps, and succession requirements.</p>
+<h3 id='8.2'><span class='secnum'>8.2</span> Purpose of Learning and Development</h3>
+<p class='lead'>This policy exists to:</p>
+<ul><li>Enhance employee skills and competence</li><li>Support operational efficiency and safety</li><li>Prepare employees for increased responsibility</li><li>Address performance gaps</li><li>Support long term organizational sustainability</li></ul>
+<h3 id='8.3'><span class='secnum'>8.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>All employees across all levels</li><li>All training and development interventions</li><li>Internal and external learning programs</li></ul>
+<h3 id='8.4'><span class='secnum'>8.4</span> Learning and Development Governance</h3>
+<p class='lead'>Learning and development shall be governed by:</p>
+<ul><li>Approved annual training plans</li><li>Budgetary controls</li><li>Performance and workforce planning data</li></ul>
+<p>All training activities require HR approval.</p>
+<h3 id='8.5'><span class='secnum'>8.5</span> Training Needs Analysis</h3>
+<p class='lead'>Training needs shall be identified through:</p>
+<ul><li>Performance review outcomes</li><li>Workforce planning gaps</li><li>Operational risk assessments</li><li>Compliance and safety requirements</li></ul>
+<p>HR shall coordinate annual Training Needs Analysis.</p>
+<h3 id='8.6'><span class='secnum'>8.6</span> Training Planning and Approval</h3>
+<p class='lead'>Training plans shall:</p>
+<ul><li>Define training objectives</li><li>Identify target participants</li><li>Specify delivery methods</li><li>Indicate cost and timelines</li></ul>
+<p>Unplanned training requires justification and approval.</p>
+<h3 id='8.7'><span class='secnum'>8.7</span> Training Delivery Methods</h3>
+<p class='lead'>Approved delivery methods include:</p>
+<ul><li>On the job training</li><li>Classroom training</li><li>External workshops and courses</li><li>Coaching and mentoring</li></ul>
+<p>Training methods shall match operational realities.</p>
+<h3 id='8.8'><span class='secnum'>8.8</span> Training Evaluation and Effectiveness</h3>
+<p class='lead'>Training effectiveness shall be evaluated based on:</p>
+<ul><li>Participant feedback</li><li>Post training performance improvement</li><li>Operational impact</li></ul>
+<p>Training without measurable impact shall be reviewed.</p>
+<h3 id='8.9'><span class='secnum'>8.9</span> Development and Career Progression</h3>
+<p class='lead'>Development initiatives shall support:</p>
+<ul><li>Skill depth in operational roles</li><li>Leadership development</li><li>Succession planning</li></ul>
+<p>Career progression shall be guided by performance and competence.</p>
+<h3 id='8.10'><span class='secnum'>8.10</span> Records Management</h3>
+<p class='lead'>HR shall maintain training records including:</p>
+<ul><li>Training plans</li><li>Attendance records</li><li>Evaluation reports</li></ul>
+<p>Records shall be retained for audit purposes.</p>
+<h3 id='8.11'><span class='secnum'>8.11</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Endorses training strategy</p>
+<p>HR Generalist</p>
+<p>Coordinates learning and development activities</p>
+<h4>Line Managers</h4>
+<p>Identify training needs</p>
+<p>Support on the job learning</p>
+<h4>Employees</h4>
+<p>Participate in approved training</p>
+<h3 id='8.12'><span class='secnum'>8.12</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Compliance shall be ensured through:</p>
+<ul><li>Training plan reviews</li><li>Budget monitoring</li><li>Training effectiveness assessments</li></ul>
+<h3 id='8.13'><span class='secnum'>8.13</span> Section Deliverables</h3>
+<p>Training Needs Analysis template</p>
+<p>Annual training plan</p>
+<p>Training evaluation form</p>
+<p>Training records register</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-9-leadership-development-and-succession-planning-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-9-leadership-development-and-succession-planning-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 9: Leadership Development And Succession Planning Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>LEADERSHIP DEVELOPMENT AND SUCCESSION PLANNING POLICY</p>
+<h3 id='9.1'><span class='secnum'>9.1</span> Policy Statement</h3>
+<p>The organization shall operate a formal leadership development and succession planning system to ensure continuity in critical roles, operational stability, and long term organizational sustainability.</p>
+<p>Leadership development and succession planning are mandatory governance processes and shall not be treated as discretionary initiatives.</p>
+<h3 id='9.2'><span class='secnum'>9.2</span> Purpose of Leadership Development and Succession Planning</h3>
+<p class='lead'>This policy exists to:</p>
+<ul><li>Ensure continuity in critical operational and management roles</li><li>Reduce leadership dependency risk</li><li>Prepare internal talent for increased responsibility</li><li>Support organizational growth and stability</li><li>Protect business operations from disruption</li></ul>
+<h3 id='9.3'><span class='secnum'>9.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>Management and supervisory roles</li><li>Operationally critical positions</li><li>Identified high potential employees</li></ul>
+<h3 id='9.4'><span class='secnum'>9.4</span> Leadership and Critical Role Identification</h3>
+<p class='lead'>The organization shall identify:</p>
+<ul><li>Leadership roles</li><li>Mission critical operational roles</li><li>Roles with high business risk impact</li></ul>
+<p>HR shall maintain a Critical Roles Register.</p>
+<h3 id='9.5'><span class='secnum'>9.5</span> Succession Planning Framework</h3>
+<p class='lead'>Succession planning shall include:</p>
+<ul><li>Identification of potential successors</li><li>Assessment of readiness levels</li><li>Development actions to close gaps</li><li>Timelines for succession readiness</li></ul>
+<p>Succession plans shall be documented and reviewed annually.</p>
+<h3 id='9.6'><span class='secnum'>9.6</span> Talent Identification and Assessment</h3>
+<p class='lead'>Potential successors shall be identified based on:</p>
+<ul><li>Performance history</li><li>Leadership capability</li><li>Competency assessments</li><li>Behavioral conduct</li></ul>
+<p>Selection shall be objective and evidence based.</p>
+<h3 id='9.7'><span class='secnum'>9.7</span> Development Actions for Successors</h3>
+<p class='lead'>Development actions may include:</p>
+<ul><li>Targeted training</li><li>Job rotation</li><li>Coaching and mentoring</li><li>Stretch assignments</li></ul>
+<p>Development plans shall be monitored and reviewed.</p>
+<h3 id='9.8'><span class='secnum'>9.8</span> Emergency Succession Arrangements</h3>
+<p class='lead'>The organization shall maintain emergency succession plans for:</p>
+<ul><li>Executive roles</li><li>Operations critical roles</li></ul>
+<p>Emergency arrangements shall ensure immediate continuity.</p>
+<h3 id='9.9'><span class='secnum'>9.9</span> Governance and Approval</h3>
+<p>Succession plans require Executive approval</p>
+<p>HR shall coordinate succession planning activities</p>
+<p>Line managers shall support development initiatives</p>
+<h3 id='9.10'><span class='secnum'>9.10</span> Monitoring and Review</h3>
+<p class='lead'>Succession plans shall be:</p>
+<ul><li>Reviewed annually</li><li>Updated based on performance and organizational changes</li><li>Audited for effectiveness</li></ul>
+<h3 id='9.11'><span class='secnum'>9.11</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Approves succession plans</p>
+<p>HR Generalist</p>
+<p>Maintains succession framework</p>
+<p>Coordinates development actions</p>
+<h4>Line Managers</h4>
+<p>Identify and support potential successors</p>
+<h3 id='9.12'><span class='secnum'>9.12</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Compliance shall be ensured through:</p>
+<ul><li>Succession plan audits</li><li>Leadership readiness reviews</li><li>Risk exposure assessments</li></ul>
+<h3 id='9.13'><span class='secnum'>9.13</span> Section Deliverables</h3>
+<p>Critical roles register</p>
+<p>Succession planning matrix</p>
+<p>Individual development plans</p>
+<p>Emergency succession plan</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-10-employee-relations-and-disciplinary-management-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-10-employee-relations-and-disciplinary-management-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 10: Employee Relations And Disciplinary Management Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>EMPLOYEE RELATIONS AND DISCIPLINARY MANAGEMENT POLICY</p>
+<h3 id='10.1'><span class='secnum'>10.1</span> Policy Statement</h3>
+<p>The organization shall maintain a structured employee relations and disciplinary management system to promote workplace harmony, operational discipline, fairness, and compliance with applicable labor laws.</p>
+<p>All employee relations matters and disciplinary actions shall be handled consistently, objectively, and in accordance with approved procedures.</p>
+<h3 id='10.2'><span class='secnum'>10.2</span> Purpose of Employee Relations and Discipline Management</h3>
+<p class='lead'>This policy exists to:</p>
+<ul><li>Promote a stable and respectful work environment</li><li>Address grievances promptly and fairly</li><li>Enforce workplace standards and rules</li><li>Correct misconduct and poor behavior</li><li>Protect the organization from legal and reputational risk</li></ul>
+<h3 id='10.3'><span class='secnum'>10.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>All employees regardless of grade or employment type</li><li>All work locations and operational units</li><li>All conduct related to workplace behavior and performance</li></ul>
+<h3 id='10.4'><span class='secnum'>10.4</span> Employee Relations Framework</h3>
+<p class='lead'>The employee relations framework is built on:</p>
+<ul><li>Mutual respect</li><li>Clear communication</li><li>Fair treatment</li><li>Procedural consistency</li></ul>
+<p>Employee relations issues shall be resolved at the lowest appropriate level where possible.</p>
+<h3 id='10.5'><span class='secnum'>10.5</span> Grievance Management Procedure</h3>
+<p class='lead'>Employees may raise grievances related to:</p>
+<ul><li>Working conditions</li><li>Supervisor conduct</li><li>Employment terms</li><li>Workplace conflicts</li></ul>
+<h4>Grievance Handling Process</h4>
+<p>Grievance submission</p>
+<p>Acknowledgement by HR</p>
+<h4>Investigation</h4>
+<p>Resolution and feedback</p>
+<p>All grievances shall be documented and tracked.</p>
+<h3 id='10.6'><span class='secnum'>10.6</span> Disciplinary Standards</h3>
+<h4>Misconduct</h4>
+<p>Breach of company policies</p>
+<p>Poor attendance</p>
+<h4>Insubordination</h4>
+<p>Safety violations</p>
+<p>Disciplinary measures shall be proportionate to the offense.</p>
+<h3 id='10.7'><span class='secnum'>10.7</span> Disciplinary Process</h3>
+<h4>Investigation</h4>
+<p>Issuance of query</p>
+<p>Employee response</p>
+<p>Disciplinary hearing where applicable</p>
+<p>Decision and documentation</p>
+<p>No disciplinary action shall be taken without due process.</p>
+<h3 id='10.8'><span class='secnum'>10.8</span> Disciplinary Actions</h3>
+<p class='lead'>Disciplinary actions may include:</p>
+<ul><li>Verbal warning</li><li>Written warning</li></ul>
+<h4>Suspension</h4>
+<h4>Termination</h4>
+<p>Sanctions shall comply with labor law and internal policies.</p>
+<h3 id='10.9'><span class='secnum'>10.9</span> Documentation and Record Management</h3>
+<h4>Grievances</h4>
+<p>Disciplinary actions</p>
+<p>Investigations and outcomes</p>
+<p>Records shall be confidential and securely stored.</p>
+<h3 id='10.10'><span class='secnum'>10.10</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Approves termination decisions</p>
+<p>HR Generalist</p>
+<p>Manages employee relations and discipline processes</p>
+<p>Ensures procedural compliance</p>
+<h4>Line Managers</h4>
+<p>Enforce workplace standards</p>
+<p>Escalate issues through HR</p>
+<h4>Employees</h4>
+<p>Comply with workplace rules and policies</p>
+<h3 id='10.11'><span class='secnum'>10.11</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Compliance shall be ensured through:</p>
+<ul><li>Periodic case reviews</li><li>Disciplinary process audits</li><li>Legal compliance checks</li></ul>
+<h3 id='10.12'><span class='secnum'>10.12</span> Section Deliverables</h3>
+<p>Grievance handling procedure</p>
+<p>Disciplinary process flowchart</p>
+<p>Warning letter templates</p>
+<p>Disciplinary records register</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-11-business-process-management-and-sop-governance-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-11-business-process-management-and-sop-governance-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 11: Business Process Management And Sop Governance Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>BUSINESS PROCESS MANAGEMENT AND SOP GOVERNANCE POLICY</p>
+<h3 id='11.1'><span class='secnum'>11.1</span> Policy Statement</h3>
+<p>The organization shall operate a formal Business Process Management and Standard Operating Procedure governance system to ensure consistency, efficiency, control, and service quality across all operations.</p>
+<p>All core and support processes shall be documented, approved, and executed strictly in accordance with approved SOPs.</p>
+<h3 id='11.2'><span class='secnum'>11.2</span> Purpose of Business Process Management</h3>
+<p class='lead'>This policy exists to:</p>
+<ul><li>Standardize operational and support activities</li><li>Reduce process variability and errors</li><li>Improve efficiency and turnaround time</li><li>Support accountability and control</li><li>Enable scalability and audit readiness</li></ul>
+<h3 id='11.3'><span class='secnum'>11.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>All operational and support processes</li><li>All departments and units</li><li>All employees involved in process execution</li></ul>
+<h3 id='11.4'><span class='secnum'>11.4</span> Process Classification</h3>
+<p class='lead'>Business processes shall be classified as:</p>
+<ul><li>Core operational processes</li><li>Support processes</li><li>Management and control processes</li></ul>
+<p>Each process category shall be documented and governed.</p>
+<h3 id='11.5'><span class='secnum'>11.5</span> Process Ownership and Accountability</h3>
+<p>Every process shall have a designated process owner</p>
+<p>Process owners are responsible for effectiveness and compliance</p>
+<p>HR shall coordinate process governance documentation</p>
+<h3 id='11.6'><span class='secnum'>11.6</span> Process Mapping Standards</h3>
+<p class='lead'>All processes shall be:</p>
+<ul><li>Clearly mapped</li><li>Sequenced logically</li><li>Assigned roles and responsibilities</li><li>Integrated with controls and approval points</li></ul>
+<p>Process maps shall be maintained and reviewed periodically.</p>
+<h3 id='11.7'><span class='secnum'>11.7</span> Standard Operating Procedure Development</h3>
+<p class='lead'>SOPs shall include:</p>
+<ul><li>Purpose and scope</li><li>Step by step procedures</li><li>Roles and responsibilities</li><li>Control points and approvals</li><li>Escalation procedures</li></ul>
+<p>Only approved SOPs may be used.</p>
+<h3 id='11.8'><span class='secnum'>11.8</span> SOP Approval and Control</h3>
+<p>SOPs require approval by relevant management</p>
+<p>HR shall maintain an SOP register</p>
+<p>Obsolete SOPs shall be withdrawn</p>
+<p>Unapproved SOPs are prohibited.</p>
+<h3 id='11.9'><span class='secnum'>11.9</span> SOP Training and Implementation</h3>
+<p class='lead'>Employees shall be:</p>
+<ul><li>Trained on applicable SOPs</li><li>Assessed for understanding</li><li>Held accountable for compliance</li></ul>
+<p>Training records shall be maintained.</p>
+<h3 id='11.10'><span class='secnum'>11.10</span> Process Monitoring and Continuous Improvement</h3>
+<p class='lead'>Processes shall be monitored through:</p>
+<ul><li>Performance indicators</li><li>Compliance reviews</li><li>Incident analysis</li></ul>
+<p>Improvement actions shall be documented and implemented.</p>
+<h3 id='11.11'><span class='secnum'>11.11</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Approves critical process changes</p>
+<p>HR Generalist</p>
+<p>Coordinates SOP governance</p>
+<h4>Process Owners</h4>
+<p>Ensure process effectiveness and compliance</p>
+<h4>Employees</h4>
+<p>Follow approved SOPs</p>
+<h3 id='11.12'><span class='secnum'>11.12</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Compliance shall be ensured through:</p>
+<ul><li>SOP audits</li><li>Process performance reviews</li><li>Non compliance reporting</li></ul>
+<h3 id='11.13'><span class='secnum'>11.13</span> Section Deliverables</h3>
+<p>Process maps</p>
+<p>SOP templates</p>
+<p>SOP register</p>
+<p>Process review checklist</p>
+<p>Proceeding immediately.</p>
+<p>Below is the final and closing section of the manual, written in the same strict corporate HR manual format, followed by formal closure to make the document submission ready.</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="section-12-change-management-and-organizational-culture-policy" role="tabpanel" tabindex="0" aria-labelledby="tab-section-12-change-management-and-organizational-culture-policy">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Section 12: Change Management And Organizational Culture Policy</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>CHANGE MANAGEMENT AND ORGANIZATIONAL CULTURE POLICY</p>
+<h3 id='12.1'><span class='secnum'>12.1</span> Policy Statement</h3>
+<p>The organization shall operate a structured change management and organizational culture framework to ensure that all organizational changes are implemented in a controlled, orderly, and sustainable manner while reinforcing desired values, behaviors, and performance standards.</p>
+<p>All organizational changes shall be formally planned, communicated, and managed. Unmanaged or informal change initiatives are prohibited.</p>
+<h3 id='12.2'><span class='secnum'>12.2</span> Purpose of Change Management</h3>
+<p class='lead'>This policy exists to:</p>
+<ul><li>Minimize disruption to operations during change</li><li>Ensure employee understanding and alignment</li><li>Protect service continuity and productivity</li><li>Reinforce organizational discipline and stability</li><li>Embed desired cultural behaviors</li></ul>
+<h3 id='12.3'><span class='secnum'>12.3</span> Scope and Applicability</h3>
+<p class='lead'>This policy applies to:</p>
+<ul><li>Structural changes</li><li>Process and system changes</li><li>Policy revisions</li><li>Technology implementation</li><li>Workforce and role changes</li></ul>
+<h3 id='12.4'><span class='secnum'>12.4</span> Change Management Governance</h3>
+<p class='lead'>All change initiatives shall be governed through:</p>
+<ul><li>Executive approval</li><li>HR coordination</li><li>Defined implementation timelines</li><li>Impact assessment and risk mitigation</li></ul>
+<p>HR is the custodian of the change management process.</p>
+<h3 id='12.5'><span class='secnum'>12.5</span> Change Identification and Approval</h3>
+<h4>Executive Management</h4>
+<p>Operational requirements</p>
+<p>Regulatory or compliance needs</p>
+<p>All proposed changes must be documented and approved before implementation.</p>
+<h3 id='12.6'><span class='secnum'>12.6</span> Change Impact Assessment</h3>
+<p class='lead'>Before implementation, HR shall conduct a change impact assessment covering:</p>
+<ul><li>Affected roles and departments</li><li>Skill and training requirements</li><li>Process and system implications</li><li>Risk and resistance factors</li></ul>
+<p>No change may proceed without impact assessment.</p>
+<h3 id='12.7'><span class='secnum'>12.7</span> Change Communication Standards</h3>
+<p class='lead'>Change communication shall:</p>
+<ul><li>Be timely and clear</li><li>Identify the purpose and scope of change</li><li>Define employee expectations</li><li>Provide channels for feedback</li></ul>
+<p>Communication records shall be retained.</p>
+<h3 id='12.8'><span class='secnum'>12.8</span> Managing Resistance to Change</h3>
+<p class='lead'>Resistance shall be managed through:</p>
+<ul><li>Engagement and consultation</li><li>Training and clarification</li><li>Leadership support and visibility</li></ul>
+<p>Unmanaged resistance shall be escalated through HR governance.</p>
+<h3 id='12.9'><span class='secnum'>12.9</span> Organizational Culture Framework</h3>
+<h4>Accountability</h4>
+<h4>Discipline</h4>
+<p>Professional conduct</p>
+<p>Customer focus</p>
+<p>Safety and compliance</p>
+<p>All HR systems shall reinforce these values.</p>
+<h3 id='12.10'><span class='secnum'>12.10</span> Culture Reinforcement Mechanisms</h3>
+<p class='lead'>Organizational culture shall be reinforced through:</p>
+<ul><li>Leadership behavior</li><li>Performance management</li><li>Recognition and discipline</li><li>Communication and training</li></ul>
+<p>Culture alignment is a leadership responsibility.</p>
+<h3 id='12.11'><span class='secnum'>12.11</span> Monitoring and Sustainability</h3>
+<p class='lead'>Change effectiveness shall be monitored through:</p>
+<ul><li>Performance indicators</li><li>Employee feedback</li><li>Operational outcomes</li></ul>
+<p>Sustainability actions shall be implemented where gaps exist.</p>
+<h3 id='12.12'><span class='secnum'>12.12</span> Roles and Responsibilities</h3>
+<h4>Managing Director</h4>
+<p>Approves major change initiatives</p>
+<p>HR Generalist</p>
+<p>Coordinates change management</p>
+<p>Monitors cultural alignment</p>
+<h4>Line Managers</h4>
+<p>Implement change within units</p>
+<p>Reinforce desired behaviors</p>
+<h4>Employees</h4>
+<p>Comply with approved changes</p>
+<h3 id='12.13'><span class='secnum'>12.13</span> Compliance and Quality Assurance</h3>
+<p class='lead'>Compliance shall be ensured through:</p>
+<ul><li>Change implementation reviews</li><li>Culture audits</li><li>Policy adherence assessments</li></ul>
+<h3 id='12.14'><span class='secnum'>12.14</span> Section Deliverables</h3>
+<p>Change management plan template</p>
+<p>Change impact assessment tool</p>
+<p>Communication plan template</p>
+<p>Culture alignment checklist</p>
+<p>End of Core Manual Content</p>
+        </div>
+      </div>
+    </section><section class="tab-panel" id="closure" role="tabpanel" tabindex="0" aria-labelledby="tab-closure">
+      <div class="panel-inner">
+        <div class="panel-title">
+          <h2>Closure</h2>
+          <div class="panel-actions">
+            <button class="ghost" type="button" data-action="print">Print</button>
+            <button class="ghost" type="button" data-action="copylink">Copy link</button>
+          </div>
+        </div>
+        <div class="panel-content">
+          <p>This Strategic HR Organizational Development Manual shall be implemented immediately upon approval. All HR, management, and operational decisions shall be guided by the provisions of this manual.</p>
+<p>Failure to comply with this manual constitutes a governance breach and shall attract corrective action.</p>
+<p>Author: Amoah Ernest Registration Number: EDC/SDC/HRIA099 – EDC/SDC/HRIA103 Year: 2025</p>
+<p>Submission Subject: FINAL PROJECT</p>
+<p>This document is issued as the official HR Organizational Development Manual for the assigned Logistics and Supply Chain Company under Group A.</p>
+<h4>Final Confirmation</h4>
+<p class='lead'>You now have:</p>
+<ul><li>A complete, end to end HR Organizational Development Manual</li><li>Written in pure corporate HR policy format</li><li>Structured for assessment, executive review, and real organizational use</li></ul>
+<p class='lead'>When you are ready, I can:</p>
+<ul><li>Convert this into a single Word document</li><li>Apply formal numbering and page formatting</li><li>Add a professional cover design</li></ul>
+<p>You may rest. The work is complete.</p>
+        </div>
+      </div>
+    </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function() {
+      const docEl = document.documentElement;
+      const tablist = document.getElementById('tablist');
+      const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+      const panels = Array.from(document.querySelectorAll('.tab-panel'));
+      const searchInput = document.getElementById('searchInput');
+      const toggleTheme = document.getElementById('toggleTheme');
+      const printAll = document.getElementById('printAll');
+      const toast = document.getElementById('toast');
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add('show');
+        window.clearTimeout(showToast._t);
+        showToast._t = window.setTimeout(() => toast.classList.remove('show'), 2200);
+      }
+
+      function setTheme(theme) {
+        docEl.setAttribute('data-theme', theme);
+        localStorage.setItem('hr_manual_theme', theme);
+        showToast('Theme set to ' + theme + '.');
+      }
+
+      function toggleThemeMode() {
+        const current = docEl.getAttribute('data-theme') || '';
+        if (current === 'dark') return setTheme('light');
+        if (current === 'light') return setTheme('dark');
+        // No explicit theme yet: choose opposite of system preference
+        const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        setTheme(prefersLight ? 'dark' : 'light');
+      }
+
+      function activateTab(tabId, opts = { focusPanel: false }) {
+        const targetTab = tabs.find(t => t.dataset.tab === tabId) || tabs[0];
+        const targetPanel = panels.find(p => p.id === targetTab.dataset.tab);
+
+        tabs.forEach(t => {
+          const isActive = t === targetTab;
+          t.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          t.tabIndex = isActive ? 0 : -1;
+          t.classList.toggle('active', isActive);
+        });
+
+        panels.forEach(p => p.classList.toggle('active', p === targetPanel));
+
+        localStorage.setItem('hr_manual_active_tab', targetTab.dataset.tab);
+        history.replaceState(null, '', '#' + targetTab.dataset.tab);
+        clearSearch();
+
+        if (opts.focusPanel && targetPanel) {
+          targetPanel.focus();
+        }
+      }
+
+      function clearSearch() {
+        searchInput.value = '';
+        const activePanel = document.querySelector('.tab-panel.active');
+        if (!activePanel) return;
+        activePanel.querySelectorAll('mark').forEach(m => {
+          const text = document.createTextNode(m.textContent);
+          m.replaceWith(text);
+        });
+      }
+
+      function highlightSearch(term) {
+        const activePanel = document.querySelector('.tab-panel.active');
+        if (!activePanel) return;
+        // Clear previous highlights
+        activePanel.querySelectorAll('mark').forEach(m => {
+          const text = document.createTextNode(m.textContent);
+          m.replaceWith(text);
+        });
+
+        const q = (term || '').trim();
+        if (!q) return;
+
+        const walker = document.createTreeWalker(activePanel, NodeFilter.SHOW_TEXT, {
+          acceptNode(node) {
+            if (!node.nodeValue) return NodeFilter.FILTER_REJECT;
+            if (node.parentElement && (node.parentElement.tagName === 'SCRIPT' || node.parentElement.tagName === 'STYLE')) {
+              return NodeFilter.FILTER_REJECT;
+            }
+            if (node.parentElement && node.parentElement.closest('mark')) return NodeFilter.FILTER_REJECT;
+            return node.nodeValue.toLowerCase().includes(q.toLowerCase()) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+          }
+        });
+
+        let firstMark = null;
+        while (walker.nextNode()) {
+          const node = walker.currentNode;
+          const text = node.nodeValue;
+          const idx = text.toLowerCase().indexOf(q.toLowerCase());
+          if (idx < 0) continue;
+
+          const before = document.createTextNode(text.slice(0, idx));
+          const match = document.createElement('mark');
+          match.textContent = text.slice(idx, idx + q.length);
+          match.style.background = 'rgba(103,232,249,0.28)';
+          match.style.color = 'inherit';
+          match.style.padding = '0 2px';
+          match.style.borderRadius = '6px';
+          const after = document.createTextNode(text.slice(idx + q.length));
+
+          const frag = document.createDocumentFragment();
+          frag.appendChild(before);
+          frag.appendChild(match);
+          frag.appendChild(after);
+
+          node.parentNode.replaceChild(frag, node);
+          if (!firstMark) firstMark = match;
+        }
+
+        if (firstMark) {
+          firstMark.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+
+      function copyActiveLink() {
+        const active = document.querySelector('.tab-panel.active');
+        if (!active) return;
+        const url = location.origin ? (location.origin + location.pathname + location.hash) : location.hash;
+        navigator.clipboard.writeText(url).then(
+          () => showToast('Link copied.'),
+          () => showToast('Copy failed.')
+        );
+      }
+
+      function printActive() {
+        window.print();
+      }
+
+      // Events
+      tablist.addEventListener('click', (e) => {
+        const btn = e.target.closest('[role="tab"]');
+        if (!btn) return;
+        activateTab(btn.dataset.tab, { focusPanel: false });
+      });
+
+      tablist.addEventListener('keydown', (e) => {
+        const current = document.querySelector('[role="tab"][aria-selected="true"]') || tabs[0];
+        const idx = tabs.indexOf(current);
+        if (idx < 0) return;
+
+        const go = (nextIdx) => {
+          const t = tabs[Math.max(0, Math.min(tabs.length - 1, nextIdx))];
+          activateTab(t.dataset.tab, { focusPanel: false });
+          t.focus();
+        };
+
+        if (e.key === 'ArrowDown') { e.preventDefault(); go(idx + 1); }
+        if (e.key === 'ArrowUp') { e.preventDefault(); go(idx - 1); }
+        if (e.key === 'Home') { e.preventDefault(); go(0); }
+        if (e.key === 'End') { e.preventDefault(); go(tabs.length - 1); }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        // Ctrl+K focuses search
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          searchInput.focus();
+          return;
+        }
+        // Alt+Up/Down switches tabs
+        if (e.altKey && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
+          e.preventDefault();
+          const current = document.querySelector('[role="tab"][aria-selected="true"]') || tabs[0];
+          const idx = tabs.indexOf(current);
+          const delta = (e.key === 'ArrowDown') ? 1 : -1;
+          const next = tabs[Math.max(0, Math.min(tabs.length - 1, idx + delta))];
+          activateTab(next.dataset.tab, { focusPanel: false });
+          next.focus();
+        }
+      });
+
+      searchInput.addEventListener('input', (e) => {
+        highlightSearch(e.target.value);
+      });
+
+      toggleTheme.addEventListener('click', toggleThemeMode);
+      printAll.addEventListener('click', printActive);
+
+      document.querySelectorAll('[data-action="print"]').forEach(btn => btn.addEventListener('click', printActive));
+      document.querySelectorAll('[data-action="copylink"]').forEach(btn => btn.addEventListener('click', copyActiveLink));
+
+      // Init
+      const savedTheme = localStorage.getItem('hr_manual_theme');
+      if (savedTheme) docEl.setAttribute('data-theme', savedTheme);
+
+      const hashTab = (location.hash || '').replace('#','').trim();
+      const savedTab = localStorage.getItem('hr_manual_active_tab');
+      const initial = hashTab || savedTab || (tabs[0] ? tabs[0].dataset.tab : null);
+      if (initial) activateTab(initial, { focusPanel: false });
+
+      // If the file is opened locally, location.origin can be "null". That is fine.
+      showToast('Ready. Use Ctrl+K to search.');
+    })();
+  </script>
+</body>
+</html>
